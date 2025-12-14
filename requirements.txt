@@ -1,0 +1,2 @@
+# No external dependencies required for core functionality
+# Add packages here if you extend the project (e.g. numpy, shapely)

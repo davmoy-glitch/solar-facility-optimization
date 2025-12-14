@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solar_opt"
+version = "0.1.0"
+description = "Facility + relay optimization starter implementation"
+authors = [ { name = "", email = "" } ]
+readme = "README.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
